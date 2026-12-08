@@ -11,7 +11,7 @@
 - 🚀  I’m currently transitioning to cybersecurity.
   
 
-- 💥 I'm going through the IBMxMCS Tech Training Program in Cybersecurity as well as the i3 Graduate Trainee Program in Cybersecurity.
+- 💥 I'm going through the i3 Graduate Trainee Program in Agentic AI, Cloud Engineering, and Cybersecurity.
   
 
 - 👫 I'm looking to collaborate on cybersecurity projects.
